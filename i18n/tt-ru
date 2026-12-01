@@ -1,0 +1,27 @@
+## HOME ##
+- id: "home.home"
+  translation: "Баш бит"
+  
+- id: "home.recent_posts"
+  translation: "Соңгы язмалар"
+
+- id: "home.see_all_posts"
+  translation: "Барлык язмаларны күрү"
+
+## SINGLE ##
+- id: "single.table_of_contents"
+  translation: "Контент таблицасы"
+
+## FOOTER ##
+- id: "footer.go_to_top"
+  translation: "Өскә бару"
+
+- id: "footer.disclaimer"
+  translation: "<a href=\"https://github.com/hugo-sid/hugo-blog-awesome\" target=\"_blank\" rel=\"noopener\">Hugo blog awesome</a> кулланып ясалган."
+
+## ERRORS ##
+- id: "errors.404"
+  translation: "404 ТАБЫЛМАДЫ"
+
+- id: "errors.404_description"
+  translation: "Сез бар булмаган юлда."
