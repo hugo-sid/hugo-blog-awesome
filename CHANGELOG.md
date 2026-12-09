@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.2](https://github.com/hugo-sid/hugo-blog-awesome/compare/v2.1.1...v2.1.2) (2026-12-09)
+
+
+### :bug: Bug Fixes
+
+* inclusion of custom-head.html ([#391](https://github.com/hugo-sid/hugo-blog-awesome/issues/391)) ([9387fc6](https://github.com/hugo-sid/hugo-blog-awesome/commit/9387fc686c2d65da6021c127ba054693a68afae6))
+
 ## [2.1.1](https://github.com/hugo-sid/hugo-blog-awesome/compare/v2.1.0...v2.1.1) (2026-08-29)
 
 
