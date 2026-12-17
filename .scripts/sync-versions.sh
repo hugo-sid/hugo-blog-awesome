@@ -14,10 +14,10 @@ read_version() {
 }
 
 NODE_VERSION=$(read_version node)
-HUGO_VERSION=$(read_version hugo)
+HUGO_VERSION=$(read_version hugo-extended)
 GO_VERSION=$(read_version go)
 
-for name_value in "node:$NODE_VERSION" "hugo:$HUGO_VERSION" "go:$GO_VERSION"; do
+for name_value in "node:$NODE_VERSION" "hugo-extended:$HUGO_VERSION" "go:$GO_VERSION"; do
     if [ -z "${name_value#*:}" ]; then
         echo "[ERROR] Could not find '${name_value%%:*}' version in $VERSIONS_FILE."
         exit 1

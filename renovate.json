@@ -8,6 +8,11 @@
       "matchFileNames": [".devcontainer/Dockerfile"],
       "matchDepNames": ["mcr.microsoft.com/devcontainers/javascript-node"],
       "enabled": false
+    },
+    {
+      "description": "Hugo v0.170.0 removed the extended edition and LibSass, which this theme's toCSS pipeline relies on. Hold Hugo below 0.170 until the Sass is migrated to Dart Sass (see #392).",
+      "matchDepNames": ["hugo-extended", "hugo"],
+      "allowedVersions": "<0.170.0"
     }
   ]
 }

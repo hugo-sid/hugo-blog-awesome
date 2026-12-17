@@ -36,7 +36,7 @@ Versions for Node.js, Hugo, and Go are defined in a single `.mise.toml` file (th
    ```toml
    [tools]
    node = "24.16.0"
-   hugo = "0.162.1"
+   hugo-extended = "0.162.1"
    go = "1.26.3"
    ```
 
