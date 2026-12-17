@@ -1,4 +1,4 @@
 [tools]
 node = "24.16.0"
-hugo-extended = "0.165.0"
+hugo-extended = "0.169.0"
 go = "1.27.0"
