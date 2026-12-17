@@ -35,9 +35,9 @@ Versions for Node.js, Hugo, and Go are defined in a single `.mise.toml` file (th
 1. **Single Source of Truth (`.mise.toml`)**: All version numbers are defined in one file:
    ```toml
    [tools]
-   node = "24.16.0"
-   hugo-extended = "0.162.1"
-   go = "1.26.3"
+   node = "x.y.z"
+   hugo-extended = "x.y.z"
+   go = "x.y.z"
    ```
 
 2. **Automated Synchronization**: A shell script (`.scripts/sync-versions.sh`) automatically propagates versions from `.mise.toml` to all configuration files:
