@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.2](https://github.com/hugo-sid/hugo-blog-awesome/compare/v2.1.1...v2.1.2) (2026-12-17)
+
+
+### :bug: Bug Fixes
+
+* **build:** use Hugo extended in mise and hold Hugo below 0.170 ([#396](https://github.com/hugo-sid/hugo-blog-awesome/issues/396)) ([099f089](https://github.com/hugo-sid/hugo-blog-awesome/commit/099f089b681c0a23d7ebdc9308154e1e674ff090))
+* inclusion of custom-head.html ([#391](https://github.com/hugo-sid/hugo-blog-awesome/issues/391)) ([9387fc6](https://github.com/hugo-sid/hugo-blog-awesome/commit/9387fc686c2d65da6021c127ba054693a68afae6))
+
 ## [2.1.1](https://github.com/hugo-sid/hugo-blog-awesome/compare/v2.1.0...v2.1.1) (2026-08-29)
 
 
