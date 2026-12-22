@@ -210,6 +210,7 @@ url = "/index.xml"
 | `medium`        | medium.com                      |
 | `microblog`     | micro.blog                      |
 | `monero`        | -                               |
+| `nano`          | -                               |
 | `mixcloud`      | mixcloud.com                    |
 | `nuget`         | nuget.org                       |
 | `paypal`        | paypal.com                      |
